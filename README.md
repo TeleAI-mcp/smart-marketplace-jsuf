@@ -1,2 +1,3 @@
-# smart-marketplace-jsuf
-A online marketplace platform for modern development workflows
+# Smart Marketplace Jsuf
+
+A online marketplace platform for modern development workflows.
